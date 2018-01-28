@@ -1,0 +1,1 @@
+See this link: https://github.com/IsekaiDevPlugins/de.isekaidev.discord.wbbBridge/wiki/How-to-get-Webhook-ID-&-Token
